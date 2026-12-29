@@ -1,5 +1,6 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>V-terra Simulator Terarium</title>
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>V-terra Simulator Terarium</title><style>body{margin:0;padding:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600&display=swap">
 <style>
@@ -639,21 +640,16 @@ function sceneTentang(){
 /* ---------- Scene Tujuan ---------- */
 function sceneTujuan(){
   destroyCharts();
-  const K=[['Interaksi','Menentukan jenis interaksi antarorganisme di terarium dan mendukungnya dengan bukti dari data simulasi.'],['Jaring-jaring makanan','Menggambar aliran makanan dari produsen, detritus, sampai predator.'],['Aliran energi','Menghitung energi yang berpindah antartingkat trofik dan yang hilang sebagai panas.'],['Daur biogeokimia','Menelusuri perpindahan karbon dan nitrogen antara udara, tumbuhan, detritivor, dan dekomposer.']];
   $('view').innerHTML=`<section class="card" style="max-width:720px;margin-inline:auto;width:100%"><h2>Tujuan belajar</h2>
-  <p style="margin-top:8px;font-size:1.08em">Murid mampu menganalisis <b>interaksi</b>, <b>jaring-jaring makanan</b>, <b>aliran energi</b>, dan <b>daur biogeokimia</b> melalui terarium biaktif.</p>
-  <div style="display:grid;gap:10px;margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${K.map((k,i)=>`<div style="border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0"><div class="muted" style="font-size:12px;letter-spacing:.06em;text-transform:uppercase">Kemampuan ${i+1}</div><h3 style="margin:4px 0 6px">${k[0]}</h3><p class="muted">${k[1]}</p></div>`).join('')}</div>
-  <p class="muted" style="margin-top:14px">Alur belajarmu: pelajari materi, rancang terarium, jalankan simulasi 21 hari, lalu kerjakan tugas analisis pada tahap tinjauan.</p></section>`;
+  <p style="margin-top:8px;font-size:1.12em">Kamu mampu menganalisis interaksi antar komponen ekosistem dan pengaruhnya bagi keseimbangan ekosistem dalam terrarium berdasarkan data dan informasi yang tersedia.</p></section>`;
 }
 /* ---------- Scene 1 ---------- */
 function scene1(){
-  $('view').innerHTML=`<section class="card"><h2>Materi: ekosistem</h2><p class="muted" style="margin-bottom:8px">Buka tiap bagian sebelum menyusun terarium.</p>
-  <details open><summary>Ekosistem dan komponennya</summary><p>Ekosistem adalah sistem interaksi antara makhluk hidup (biotik) dengan faktor lingkungannya (abiotik). Terarium biaktif adalah ekosistem buatan kecil yang mampu bertahan tanpa pakan dari luar.</p></details>
-  <details><summary>Kedudukan makhluk hidup</summary><ul><li><b>Produsen:</b> membuat bahan organik sendiri (autotrof).</li><li><b>Konsumen primer:</b> heterotrof pemakan tumbuhan. Di terarium ini tidak ada konsumen primer; seluruh energi produsen mengalir lewat detritus.</li><li><b>Detritivor:</b> memakan detritus (serasah, bangkai, kotoran).</li><li><b>Dekomposer:</b> jamur dan bakteri yang mengurai detritus dan melepaskan hara, termasuk nitrogen (aktif otomatis).</li><li><b>Predator detritivor:</b> memangsa detritivor.</li></ul></details>
-  <details><summary>Organisme tanah menurut ukuran</summary><ul><li><b>Mikroorganisme:</b> bakteri dan jamur; mikroskopis.</li><li><b>Mikrofauna:</b> kurang dari 0,1 mm, misalnya protozoa dan nematoda.</li><li><b>Mesofauna:</b> sekitar 0,1–2 mm, misalnya Folsomia dan tungau.</li><li><b>Makrofauna:</b> lebih dari 2 mm, misalnya kutu kayu dan cacing tanah.</li></ul><p class="muted">Tanah yang hidup sudah memuat mikroorganisme dan mikrofauna. Tanah pot yang disterilkan tidak.</p></details>
-  <details><summary>Interaksi</summary><p>Interaksi biotik dengan abiotik (misalnya suhu dan tumbuhan), dan biotik dengan biotik: kompetisi, predasi, simbiosis (mutualisme, komensalisme, parasitisme), amensalisme, dan netral.</p></details>
-  <details><summary>Rantai dan jaring-jaring makanan, aliran energi</summary><p>Rantai makanan perumput diawali autotrof; rantai makanan detritus diawali detritus. Energi masuk sebagai cahaya, diubah menjadi energi kimia oleh produsen, diteruskan lewat makanan, lalu dilepas sebagai panas. Energi mengalir satu arah.</p></details>
-  <details><summary>Terarium terbuka dan tertutup</summary><p>Terarium tertutup menahan uap air sehingga kelembaban tetap tinggi dan hampir tidak perlu disiram. Terarium terbuka cepat kehilangan air dan perlu disiram. Kamu akan memilih sendiri di scene Simulasi.</p></details></section>`;
+  const URL_M='https://www.canva.com/design/DAHe_TaCLks/EwW-gWgN1Ti0XbjjvyfS9w/view';
+  $('view').innerHTML=`<section class="card" style="max-width:900px;margin-inline:auto;width:100%"><h2>Materi: ekosistem</h2>
+  <p class="muted" style="margin-top:6px">Baca slide sampai selesai, lalu tekan Lanjut. Geser dengan panah di bawah slide.</p>
+  <div style="position:relative;width:100%;aspect-ratio:16/9;margin-top:12px;border-radius:14px;overflow:hidden;border:1.5px solid var(--line);background:var(--bg)"><iframe src="${URL_M}?embed" title="Materi ekosistem V-terra" loading="lazy" allowfullscreen allow="fullscreen" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
+  <p class="muted" style="margin-top:10px;font-size:13px">Slide tidak tampil? <a href="${URL_M}" target="_blank" rel="noopener">Buka materi di tab baru</a>.</p></section>`;
 }
 /* ---------- Scene 2 ---------- */
 function scene2(){
